@@ -1,8 +1,8 @@
 # Atividade de Design Patterns
 
-Este repositorio foi desenvolvido como parte de uma atividade da faculdade, com o objetivo de demonstrar a implementacao pratica de tres padroes de projeto utilizando Java.
+Este repositório foi desenvolvido como parte de uma atividade da faculdade, com o objetivo de demonstrar a implementação prática de três padrões de projeto utilizando Java.
 
-A proposta e apresentar exemplos simples e objetivos que ajudem a entender como cada design pattern pode ser aplicado para resolver problemas comuns de desenvolvimento de software.
+A proposta é apresentar exemplos simples e objetivos que ajudem a entender como cada Design Pattern pode ser aplicado para resolver problemas comuns de desenvolvimento de software.
 
 ## Patterns implementados
 
@@ -10,39 +10,42 @@ A proposta e apresentar exemplos simples e objetivos que ajudem a entender como 
 
 Local: `builder/`
 
-Demonstra a construcao de objetos complexos passo a passo. O exemplo monta diferentes tipos de computadores personalizados usando a classe `ComputadorBuilder`.
+Demonstra a construção de objetos complexos passo a passo. O exemplo monta diferentes tipos de computadores personalizados usando a classe `ComputadorBuilder`.
 
 Arquivos principais:
-- `Computador.java`
-- `ComputadorBuilder.java`
-- `Main.java`
+
+* `Computador.java`
+* `ComputadorBuilder.java`
+* `Main.java`
 
 ### Composite
 
 Local: `composite/`
 
-Demonstra a representacao de estruturas hierarquicas em formato de arvore. O exemplo simula um sistema de arquivos com pastas e arquivos, permitindo calcular tamanhos e exibir a estrutura completa de forma uniforme.
+Demonstra a representação de estruturas hierárquicas em formato de árvore. O exemplo simula um sistema de arquivos com pastas e arquivos, permitindo calcular tamanhos e exibir a estrutura completa de forma uniforme.
 
 Arquivos principais:
-- `FileSystemComponent.java`
-- `File.java`
-- `Directory.java`
-- `SizeFormatter.java`
-- `Main.java`
+
+* `FileSystemComponent.java`
+* `File.java`
+* `Directory.java`
+* `SizeFormatter.java`
+* `Main.java`
 
 ### Strategy
 
 Local: `strategy/`
 
-Demonstra a troca de algoritmos em tempo de execucao. O exemplo aplica diferentes estrategias de desconto em um carrinho de compras.
+Demonstra a troca de algoritmos em tempo de execução. O exemplo aplica diferentes estratégias de desconto em um carrinho de compras.
 
 Arquivos principais:
-- `DiscountStrategy.java`
-- `NoDiscount.java`
-- `PercentageDiscount.java`
-- `FixedDiscount.java`
-- `Cart.java`
-- `Main.java`
+
+* `DiscountStrategy.java`
+* `NoDiscount.java`
+* `PercentageDiscount.java`
+* `FixedDiscount.java`
+* `Cart.java`
+* `Main.java`
 
 ## Estrutura do projeto
 
@@ -98,6 +101,6 @@ javac *.java
 java Main
 ```
 
-## Objetivo academico
+## Objetivo acadêmico
 
-Este repositorio tem finalidade educacional e foi criado para registrar o desenvolvimento da atividade, demonstrando o entendimento e a aplicacao dos padroes Builder, Composite e Strategy em cenarios praticos.
+Este repositório tem finalidade educacional e foi criado para registrar o desenvolvimento da atividade, demonstrando o entendimento e a aplicação dos padrões Builder, Composite e Strategy em cenários práticos.
